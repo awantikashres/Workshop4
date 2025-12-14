@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Registration System</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<h1>User Registration</h1>
+	
+	<form id="registrationForm" action="registration.php" method="post">
+		
+		<p>
+			<label>Name: </label>
+			<input type="text" name="name" id="name" placeholder="Enter your name" required>
+		</p>
+
+		<p>
+			<label>Email: </label>
+			<input type="email" name="email" id="email" placeholder="Enter your email" required>
+		</p>
+
+		<p>
+			<label>Password: </label>
+			<input type="password" name="password" id="password" placeholder="Enter your password" required>
+		</p>
+
+		<p>
+			<label>Confirm Password</label>
+			<input type="password" name="confirm_password" id = "confirm_password" placeholder="Re-Enter your password" required>
+		</p>
+
+		<button type="submit">Register</button>
+
+	</form>
+
+		
+</body>
+</html>
